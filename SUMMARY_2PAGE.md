@@ -52,4 +52,4 @@ Only 12 regions from three specimens are available, so results are fragile and e
 
 The repository contains notebooks and code for every stage, per-region result files, summary JSON, figures, decision traces and the negative-results appendix. Classical results reproduce exactly; GPU AI runs are seed-variable and all seeds are reported. No raw dataset or model weights are redistributed. Dataset: Bachmann et al., Zenodo 21931379 (CC BY 4.0). µSAM and SAM are cited in the repository.
 
-**AI assistance disclosure:** [CONFIRM WORDING AGAINST HACKATHON RULES — draft: "This project uses AI/ML models (U-Net and a fine-tuned µSAM encoder). Code and submission materials were developed with AI assistance; experiments were run and verified by the author in Google Colab, and all results, limitations and negative results are reported as measured."]
+
