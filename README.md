@@ -120,10 +120,7 @@ exposes.
 
 ## Repository layout
 
-- `SUMMARY_2PAGE.md` / `.docx` / `.pdf` — the 2-page submission summary
-  (upload the DOCX to Google Docs, as preferred by organisers).
 - `ONE_PAGE_OVERVIEW.md` — one-page overview (backup).
-- `VIDEO_SCRIPT.md` — ~2-minute video script (primary) + 90-second backup.
 - `NEGATIVE_RESULTS.md` — what did not work, and why it matters.
 - `ACQUISITION_REPLAY.md` — strategy comparison (error, coverage,
   wrong-stop, cumulative cost) vs fixed/random acquisitions.
