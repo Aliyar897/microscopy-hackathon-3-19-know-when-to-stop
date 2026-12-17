@@ -36,6 +36,4 @@ cost proxy.
   replay table/trace now show that evidence explicitly.
 - Only 12 regions / 3 specimens; estimator selection during the
   hackathon carries selection bias (each AI endpoint predeclared).
-- Final video, Google Docs summary link and form submission are
-  outside the repo and still to be completed by Ali.
 
