@@ -92,6 +92,32 @@ conservative classical calibrated policy: **accepts 1/12 regions at
 trust — that gap, across specimens, is the open problem this entry
 exposes.
 
+## How this maps to the Challenge 3.19 card
+
+- **Estimate fraction + report uncertainty + accept/request/flag:**
+  the workflow starts from BSE-low, requests the cheap SE-low view,
+  estimates carbide fraction (final hybrid, 4.58 pp), reports
+  uncertainty (disagreement, entropy, ambiguous mass, seed std), and
+  accepts or flags. Per-region decisions, costs and wrong-stops are
+  in `results/FINAL_DECISION_TRACE.csv`.
+- **Registered SE/BSE × low/high dwell:** all 48 images are used in
+  baselines/replay; the headline estimator uses only the two cheap
+  low-dwell views because high dwell does not pay for its cost here.
+- **Robust measurement first, then acquisition replay:** classical
+  estimator and LOSO-calibrated accept/flag precede the AI stages;
+  sequential decisions are replayed over recorded views in
+  `ACQUISITION_REPLAY.md`.
+- **Error, coverage, wrong-stop, cumulative cost vs fixed and
+  random acquisitions:** full table in `ACQUISITION_REPLAY.md`
+  (training-average sanity baseline 14.26 pp; always-low 15.67;
+  always-high 14.48; always-all-4 13.03 at cost 21.81; random
+  upgrades 15.05 at cost 5.66; final hybrid 4.58 at cost 0.84).
+- **Held-out specimens:** leave-one-specimen-out throughout.
+- **Extra observations:** SE-low request helped in 9/12 regions;
+  high-dwell pair would have helped vs classical in only 2/12;
+  all-4 mean beats the final hybrid in 0/12.
+- Requirement-by-requirement audit: `CHALLENGE_AUDIT.md`.
+
 ## Repository layout
 
 - `SUMMARY_2PAGE.md` / `.docx` / `.pdf` — the 2-page submission summary
@@ -99,6 +125,12 @@ exposes.
 - `ONE_PAGE_OVERVIEW.md` — one-page overview (backup).
 - `VIDEO_SCRIPT.md` — ~2-minute video script (primary) + 90-second backup.
 - `NEGATIVE_RESULTS.md` — what did not work, and why it matters.
+- `ACQUISITION_REPLAY.md` — strategy comparison (error, coverage,
+  wrong-stop, cumulative cost) vs fixed/random acquisitions.
+- `CHALLENGE_AUDIT.md` — requirement-by-requirement audit vs the
+  challenge card.
+- `results/FINAL_DECISION_TRACE.csv` — 12-region accept/request/flag
+  trace under conservative classical and final seed-std rules.
 - `figures/` — headline progression, per-specimen chart, synthetic
   SEM panels, SE vs BSE diagram, classical cost–error plot.
 - `results/` — per-region CSVs and summaries for classical v2, U-Net
