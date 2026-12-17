@@ -39,14 +39,3 @@ cost proxy.
 - Final video, Google Docs summary link and form submission are
   outside the repo and still to be completed by Ali.
 
-## Files Ali must upload to GitHub to update the public repo
-
-Upload these exact paths (same folder structure), replacing README:
-
-1. `README.md` (updated: challenge-requirements mapping section)
-2. `ACQUISITION_REPLAY.md` (new)
-3. `CHALLENGE_AUDIT.md` (new, this file)
-4. `results/FINAL_DECISION_TRACE.csv` (new)
-
-Nothing else changed. The 2-page summary was not modified, so its
-exact 2-page length is preserved.
