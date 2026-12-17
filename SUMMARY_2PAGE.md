@@ -4,9 +4,9 @@
 
 **Microscopy Hackathon 3, Challenge 3.19**
 
-**Video:** [INSERT VIDEO LINK]
+**Video:** [https://youtu.be/QztDp78yIGk]
 
-**Code:** [INSERT GITHUB LINK OR SHARED-DRIVE LINK]
+**Code:** [https://github.com/Aliyar897/microscopy-hackathon-3-19-know-when-to-stop/]
 
 ## Summary
 
